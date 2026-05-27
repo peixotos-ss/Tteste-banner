@@ -1,0 +1,85 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    background-color: rgba(255, 30, 0, 0.925);
+    padding: 18px;
+    color: white;
+}
+
+.esquerda{
+    width: 50%;
+    font-size: 20px;
+    font-family: "Playwrite GB J", cursive;
+}
+
+
+
+.direita{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50%;
+    gap: 50px;
+    font-size: 18px;
+}
+
+
+.s1{
+    background-image: url(../asstes/imgs/bg.jpg) ;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 200px;
+    color: white;
+}
+/* .s1::after{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    background: #130f40;
+    opacity: .7;
+    z-index: -1;
+} */
+
+h1{
+    font-size: 100px;
+    letter-spacing: 5px;
+    width: 100%;
+    text-align: center;
+    line-height: 120px;
+}
+
+
+.s2{
+    padding-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+h2{
+    font-size: 40px;
+    padding: 20px;
+}
+
+.s2 p{
+    padding: 40px;
+    align-items: center;
+    font-size: 15px;
+}
